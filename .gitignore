@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.tar.gz
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+*.log
+.env
+.DS_Store
